@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="把 PDF / Word / TXT 试卷变成可乱序刷题的题库，作答后自动批改，统计用时、错误率与错题知识点。">
+<title>刷题机 · 导入试卷，乱序刷题，自动批改</title>
+<style>
+/*@CSS@*/
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand" id="brand" role="button" tabindex="0" style="cursor:pointer">
+      <div class="brand-logo">刷</div>
+      <div class="brand-text">
+        <strong>刷题机</strong>
+        <small>导入试卷 → 乱序刷题 → 自动批改 → 错题复盘</small>
+      </div>
+    </div>
+    <nav class="steps" id="steps" aria-label="步骤"></nav>
+    <div class="topbar-actions">
+      <button type="button" class="btn ghost sm" data-act="help">使用说明</button>
+      <button type="button" class="btn line sm" data-act="top-import">换一份文件</button>
+    </div>
+  </header>
+
+  <main class="main" id="view"></main>
+
+  <footer class="foot">
+    <span>纯本地运行 · 题库与练习记录只保存在这台设备的浏览器里</span>
+    <span class="nowrap">键盘：<span class="kbd">A</span>–<span class="kbd">D</span> 选择 · <span class="kbd">←</span>/<span class="kbd">→</span> 切题 · <span class="kbd">Ctrl</span>+<span class="kbd">Enter</span> 交卷</span>
+  </footer>
+</div>
+
+<div class="toast-root" id="toastRoot"></div>
+<div id="modalRoot"></div>
+
+<input type="file" id="fileInput" class="hidden" accept=".pdf,.docx,.txt,.md,.markdown,.json">
+<input type="file" id="jsonInput" class="hidden" accept=".json">
+
+<script>
+/*@VENDOR@*/
+</script>
+<script>
+/*@JS@*/
+</script>
+</body>
+</html>
